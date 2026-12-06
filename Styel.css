@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f3f5f9; color: #1d2433; }
+header { background: #2f6fed; color: #fff; padding: 16px; text-align: center; }
+header h1 { margin: 0; }
+header p { margin: 4px 0 0; opacity: .9; }
+main { max-width: 720px; margin: 0 auto; padding: 12px; }
+.card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 14px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+h2 { margin-top: 0; }
+form, .filters { display: grid; gap: 8px; }
+input, select, button { padding: 10px; font-size: 16px; border: 1px solid #c9d0de; border-radius: 8px; width: 100%; }
+button { background: #2f6fed; color: #fff; border: none; cursor: pointer; }
+button.secondary, #cancelBtn { background: #6b7385; }
+.hidden { display: none; }
+.error { color: #c62828; margin: 6px 0 0; min-height: 1em; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; }
+.stats div { background: #eef2fb; border-radius: 8px; padding: 10px; }
+.stats span { display: block; font-size: 13px; color: #55607a; }
+.stats b { font-size: 18px; }
+.bar { background: #e1e6f0; border-radius: 8px; height: 16px; overflow: hidden; }
+#bar { background: #2fa36b; height: 100%; width: 0; transition: width .3s; }
+#alerts li { margin-bottom: 6px; }
+#list { list-style: none; padding: 0; margin: 0; }
+#list li { border-bottom: 1px solid #e5e8ef; padding: 10px 0; display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+#list .meta { font-size: 13px; color: #6b7385; }
+.in { color: #2fa36b; font-weight: 600; }
+.out { color: #c62828; font-weight: 600; }
+.actions button { width: auto; padding: 6px 10px; font-size: 14px; margin-left: 4px; }
+#legend span { display: inline-block; margin: 4px 10px 0 0; font-size: 13px; }
+#legend i { display: inline-block; width: 10px; height: 10px; margin-right: 4px; border-radius: 2px; }
+canvas { max-width: 100%; }
+@media (min-width: 600px) {
+  form { grid-template-columns: 1fr 1fr; }
+  form button { grid-column: span 1; }
+  .filters { grid-template-columns: 1fr 1fr; }
+}
