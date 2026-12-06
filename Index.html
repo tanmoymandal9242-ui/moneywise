@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoneyWise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>MoneyWise</h1><p>Pocket money and savings tracker</p></header>
+<main>
+<section class="card" id="dashboard">
+<h2>Dashboard</h2>
+<div class="stats">
+<div><span>Received</span><b id="totalIn">₹0</b></div>
+<div><span>Spent</span><b id="totalOut">₹0</b></div>
+<div><span>Balance</span><b id="balance">₹0</b></div>
+</div>
+<h3>Spending by category</h3>
+<canvas id="chart" width="320" height="220"></canvas>
+<div id="legend"></div>
+<h3>Savings goal</h3>
+<div class="bar"><div id="bar"></div></div>
+<p id="goalText">No goal set yet.</p>
+<h3>Smart alerts</h3>
+<ul id="alerts"></ul>
+</section>
+
+<section class="card">
+<h2>Set savings goal</h2>
+<form id="goalForm">
+<input type="number" id="goalAmount" placeholder="Target amount (₹)" min="1" step="any">
+<input type="date" id="goalDate">
+<button type="submit">Save goal</button>
+</form>
+<p class="error" id="goalError"></p>
+</section>
+
+<section class="card">
+<h2 id="formTitle">Add entry</h2>
+<form id="entryForm">
+<input type="date" id="date">
+<select id="type">
+<option value="in">Money in</option>
+<option value="out">Money out</option>
+</select>
+<select id="category">
+<option>Pocket money</option>
+<option>Food and snacks</option>
+<option>Travel</option>
+<option>Books</option>
+<option>Entertainment</option>
+<option>Other</option>
+</select>
+<input type="number" id="amount" placeholder="Amount (₹)" step="any">
+<input type="text" id="note" placeholder="Note (optional)" maxlength="80">
+<button type="submit" id="saveBtn">Add</button>
+<button type="button" id="cancelBtn" class="hidden">Cancel edit</button>
+</form>
+<p class="error" id="error"></p>
+</section>
+
+<section class="card">
+<h2>History</h2>
+<div class="filters">
+<input type="search" id="search" placeholder="Search notes">
+<select id="fCategory"><option value="">All categories</option></select>
+<input type="date" id="fFrom">
+<input type="date" id="fTo">
+</div>
+<ul id="list"></ul>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
